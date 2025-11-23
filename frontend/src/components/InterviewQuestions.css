@@ -1,0 +1,123 @@
+/* InterviewQuestions.css */
+
+/* Global font and background */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f6fa;
+    margin: 0;
+    padding: 0;
+}
+
+/* Main container */
+.interview-container {
+    max-width: 700px;
+    margin: 50px auto;
+    background-color: #ffffff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+.interview-container h2 {
+    text-align: center;
+    color: #1f2937;
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+/* Input form */
+.interview-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.interview-container input[type="text"] {
+    padding: 10px 15px;
+    font-size: 1rem;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.interview-container input[type="text"]:focus {
+    border-color: #29335C;
+}
+
+/* Buttons */
+.interview-container button {
+    padding: 10px 20px;
+    font-size: 1rem;
+    background-color: #29335C;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.interview-container button:disabled {
+    background-color: #93c5fd;
+    cursor: not-allowed;
+}
+
+.interview-container button:hover:not(:disabled) {
+    background-color: #29335C;
+}
+
+/* Question Box */
+.question-box {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.question-box h3 {
+    color: #1f2937;
+    margin-bottom: 5px;
+}
+
+.question-box p {
+    background-color: #f3f4f6;
+    padding: 15px;
+    border-left: 5px solid #29335C;
+    border-radius: 8px;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* Textarea */
+.question-box textarea {
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    resize: vertical;
+    outline: none;
+}
+
+.question-box textarea:focus {
+    border-color: #3b82f6;
+}
+
+/* Score */
+.question-box p:last-child {
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #10b981; /* green for score */
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .interview-container {
+        margin: 20px;
+        padding: 20px;
+    }
+
+    .question-box textarea {
+        font-size: 0.95rem;
+    }
+}
